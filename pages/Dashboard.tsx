@@ -212,7 +212,7 @@ const BillingView = () => {
 };
 
 const SettingsView = () => {
-  const [token, setToken] = useState('MTA1NzgyMjU1Nzc1NzI1NTc0MQ.GchZfg.GWpYXIr5rI8wHh6E5xwfpKwIy-z5b17Joq_vo8');
+  const [token, setToken] = useState('SK_TOKEN_1234567890');
   const [copied, setCopied] = useState(false);
 
   const handleCopy = () => {
